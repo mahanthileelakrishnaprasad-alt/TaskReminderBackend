@@ -1,0 +1,23 @@
+# Virtual environments & local build artifacts
+myvenv/
+venv/
+.venv/
+staticfiles/
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+
+# Version control & editor/OS files
+.git/
+.gitignore
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
